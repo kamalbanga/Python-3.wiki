@@ -7,5 +7,10 @@
 4. [Fun](4.-Fun)
 5. [Python 2 to 3](5.-Python-2-to-3): For those who know Python 2 and want to learn what's different in Python 3.
 
-Why learn Python?
- - ![The Incredible Growth of Python](https://www.google.com/search?biw=1368&bih=748&tbm=isch&sa=1&ei=EMJ6W8ODKsn5vASk87JY&q=python+growth+stackoverflow&oq=python+growth+stackoverflow&gs_l=img.3...1908.4187.0.4322.14.8.0.0.0.0.719.719.6-1.1.0....0...1c.1.64.img..13.0.0....0.xjUGADqnB0k#imgrc=z_PJudT2-xwooM:)
+## Why learn Python?
+#### Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) and is the fastest-growing major programming language
+![The Incredible Growth of Python](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png)
+
+#### It can do everything data. 
+1. Apache Spark has official APIs for 4 languages, **Scala**, **Java**, **Python**, **R**
+2. Most data scientists use either **Tensorflow** or **PyTorch**. 
