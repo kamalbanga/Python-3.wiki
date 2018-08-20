@@ -1,7 +1,5 @@
 **Python 3 wiki is a mini-book, _Mastering Python 3: Reference & Idioms_**
 
-I am grateful to my babu, who supported me always! She's fucking-A class
-
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
 1. [Reference](1.-Reference): For those who already know some Python. Contains common usage with examples
