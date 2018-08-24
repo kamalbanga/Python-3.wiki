@@ -10,8 +10,12 @@
 
 ## Why learn Python?
 #### Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) and is the fastest-growing major programming language
-![The Incredible Growth of Python](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/09/growth_major_languages-1-1400x1200.png)
 
 #### It can do everything data. 
 1. Apache Spark has official APIs for 4 languages, **Scala**, **Java**, **Python**, **R**
 2. [Most data scientists use either **Tensorflow** or **PyTorch**](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools). 
+___
+
+## Credits
+1. _Closures_ in **Mistakes** chapter has been taken from the book **Fluent Python**.
+2. Central Limit Theorem and Pythagorean triplets snippets in **Fun** chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh).
