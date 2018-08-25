@@ -9,11 +9,7 @@
 5. [Python 2 to 3](5.-Python-2-to-3): For those who know Python 2 and want to learn what's different in Python 3.
 
 ## Why learn Python?
-#### Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) and is the fastest-growing major programming language
-
-#### It can do everything data. 
-1. Apache Spark has official APIs for 4 languages, **Scala**, **Java**, **Python**, **R**
-2. [Most data scientists use either **Tensorflow** or **PyTorch**](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools). 
+Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) 📈 and is the fastest-growing major programming language. It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch).
 ___
 
 ## Credits
