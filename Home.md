@@ -1,4 +1,4 @@
-WIP
+Work in Progress 🚧 🏗 
 
 **Python 3 wiki is a mini-book, _Mastering Python 3: Reference & Idioms_**
 
