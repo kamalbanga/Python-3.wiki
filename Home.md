@@ -9,6 +9,7 @@ Work in Progress 🚧 🏗
 3. [Common Pitfalls](3.-Common-Pitfalls): Most prominent mistakes
 4. [Fun](4.-Fun)
 5. [Python 2 to 3](5.-Python-2-to-3): For those who know Python 2 and want to learn what's different in Python 3.
+___
 
 ## Why learn Python?
 Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) 📈 and is the fastest-growing major programming language. It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). It harbours one of the [most used web frameworks](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools) (Django).
