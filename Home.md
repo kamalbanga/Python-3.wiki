@@ -16,5 +16,5 @@ Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredi
 ___
 
 ## Credits
-1. _Closures_ in **Mistakes** chapter has been taken from the book **Fluent Python**.
-2. Central Limit Theorem and Pythagorean triplets snippets in **Fun** chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh).
+1. _Closures_ in **Common Pitfalls** chapter has been taken from the book **Fluent Python**.
+2. Central Limit Theorem and Pythagorean triplets snippets in **Fun** chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
