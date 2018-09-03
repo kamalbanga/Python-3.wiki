@@ -19,3 +19,4 @@ ___
 1. _Closures_ in _Common Pitfalls_ chapter has been taken from the book **Fluent Python**.
 2. Central Limit Theorem and Pythagorean triplets snippets in _Fun_ chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
 3. DFS in _Fun_ chapter is borrowed from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)
+___
