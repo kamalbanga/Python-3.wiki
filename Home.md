@@ -1,6 +1,6 @@
 Work in Progress 🚧 🏗 
 
-**Python 3 wiki is a mini-book, _Mastering Python 3: Reference & Idioms_**
+**Python 3 wiki is a mini-book 📘, _Mastering Python 3: Reference & Idioms_**
 
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
@@ -16,5 +16,6 @@ Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredi
 ___
 
 ## Credits
-1. _Closures_ in **Common Pitfalls** chapter has been taken from the book **Fluent Python**.
-2. Central Limit Theorem and Pythagorean triplets snippets in **Fun** chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
+1. _Closures_ in _Common Pitfalls_ chapter has been taken from the book **Fluent Python**.
+2. Central Limit Theorem and Pythagorean triplets snippets in _Fun_ chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
+3. DFS in _Fun_ chapter is borrowed from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)
