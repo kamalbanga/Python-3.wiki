@@ -1,7 +1,7 @@
 Work in Progress 🚧 🏗 
 
 **Python 3 wiki is a mini-book 📘, _Mastering Python 3: Reference & Idioms_**
-
+![Python Logo](https://goo.gl/images/Jazm1s)
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
 1. [Reference](1.-Reference): Contains common usage with examples
