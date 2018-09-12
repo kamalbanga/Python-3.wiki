@@ -1,8 +1,6 @@
 Work in Progress 🚧 🏗 
 
-**Python 3 wiki is a mini-book 📘, _Mastering Python 3: Reference & Idioms_**
-
-![Python Logo](https://goo.gl/images/Jazm1s)
+### This Python 3 wiki is a mini-book 📘, _Python in a Snap: Reference & Idioms_
 
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
@@ -20,6 +18,7 @@ ___
 ## Links to Great Content
  * [Solving Sudoku](http://norvig.com/sudoku.html) by Peter Norvig
  * [Spell Correction](http://norvig.com/spell-correct.html) by Peter Norvig
+ * [DFS and BFS](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/) in Python
 ___
 
 ## Credits
