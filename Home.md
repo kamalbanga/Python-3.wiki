@@ -7,7 +7,7 @@ Work in Progress 🚧 🏗
 1. [Reference](1.-Reference): Contains common usage with examples
 2. [Idioms](2.-Idioms): Better ways of doing common tasks
 3. [Common Pitfalls](3.-Common-Pitfalls): Most prominent mistakes
-4. [Snippets for Fun and Profit](4.-Snippets-for-Fun-and-Profit)
+4. [Snippets for Fun and Profit](4.-Snippets-for-Fun-and-Profit): Coding is best learnt by trying out little snippets of code that do something worthwhile.
 5. [Python 2 to 3](5.-Python-2-to-3): For those who know Python 2 and want to learn what's different in Python 3.
 ___
 
