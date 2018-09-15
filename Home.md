@@ -1,6 +1,6 @@
 Work in Progress 🚧 🏗 
 
-### This Python 3 wiki is a mini-book 📘, _Python in a Snap: Reference & Idioms_
+### This Python 3 wiki is a mini-book 📘, _Python in a Flash: Reference & Idioms_
 
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
