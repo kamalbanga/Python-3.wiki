@@ -13,6 +13,7 @@ Work in Progress 🚧 🏗
 ___
 
 ## Why learn Python?
+![import antigravity](https://xkcd.com/353/)
 Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) 📈 and is the fastest-growing major programming language. It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). It harbours one of the [most used web frameworks](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools) (Django).
 ___
 
