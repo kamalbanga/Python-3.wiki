@@ -13,7 +13,10 @@ Work in Progress 🚧 🏗
 ___
 
 ## Why learn Python?
-Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) 📈 and is the fastest-growing major programming language. It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). It harbours one of the [most used web frameworks](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools) (Django).
+ * Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) 📈 and is the fastest-growing major programming language. 
+ * It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). 
+ * It harbours one of the [most used web frameworks](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools) (Django).
+ * It is dynamically typed and hence the learning curve is easy. It has first-class functions which means you can start learning and using it right away instead of the OOP bloat.
 ___
 
 ## Links to Great Content
@@ -23,9 +26,9 @@ ___
 ___
 
 ## Credits
-1. _Closures_ in _Common Pitfalls_ chapter has been taken from the book **Fluent Python**.
-2. Central Limit Theorem and Pythagorean triplets snippets in _Fun_ chapter have been taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
-3. DFS in _Fun_ chapter is borrowed from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)'s blog
-4. Example in _Floating Point_ section in _Common Pitfalls_ chapter has been taken from Rachel Thomas' Computational Linear Algebra, Lecture 1.
+1. _Closures_ in _Common Pitfalls_ chapter is taken from the book **Fluent Python**.
+2. Central Limit Theorem and Pythagorean triplets snippets in _Fun_ chapter are taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
+3. DFS in _Fun_ chapter is taken from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)'s blog
+4. Example in _Floating Point_ section in _Common Pitfalls_ chapter is taken from Rachel Thomas' Computational Linear Algebra, Lecture 1.
 
 ___
