@@ -6,8 +6,8 @@ Work in Progress 🚧 🏗
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
 1. [Reference](1.-Reference) 📃: Contains common usage with examples
-2. [Idioms](2.-Idioms) 💯: Better ways of doing common tasks
-3. [Common Pitfalls](3.-Common-Pitfalls) ⁉️: Most prominent mistakes
+2. [Idioms](2.-Idioms) 💯: Better/Pythonic ways of doing common tasks
+3. [Common Pitfalls](3.-Common-Pitfalls) ⁉️: Most prominent mistakes and Python quirks
 4. [Snippets for Fun and Profit](4.-Snippets-for-Fun-and-Profit): Coding is best learnt by tinkering with common recipes.
 ___
 
