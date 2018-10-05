@@ -1,7 +1,7 @@
 Work in Progress 🚧 🏗 
 
 **This Python 3 wiki is a mini-book** 📘:
-## ⚡️ _Python in a Flash: Reference & Idioms_
+## ⚡️ _Python in a Flash: Idioms and Recipes_
 
 ## Contents
 0. [Tutorial](0.-Tutorial): For those who know programming in C++/Java and want to learn Python.
