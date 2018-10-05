@@ -1,6 +1,6 @@
 Work in Progress 🚧 🏗 
 
-**This Python 3 wiki is a mini-book** 📘:
+**This Python 3 wiki is a free mini-book** 📘:
 ## ⚡️ _Python in a Flash: Idioms & Recipes_
 
 ## Contents
