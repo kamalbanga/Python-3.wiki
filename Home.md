@@ -29,9 +29,10 @@ ___
 
 ## Credits
 1. _Closures_ in _Common Pitfalls_ chapter is taken from the book **Fluent Python**.
-2. _Strings_ section in _Reference_ chapter contains snippets from the book **Python Cookbook, 3rd Ed**.
+2. Few snippets in _Strings_ section, flattening nested iterable is from the book **Python Cookbook, 3rd Ed**.
 2. Central Limit Theorem and Pythagorean triplets snippets in _Fun_ chapter are taken from [Raymond Hettinger's tweets](https://twitter.com/raymondh). The advice of "Specialized tool beats a general purpose tool" also comes from him.
 3. DFS in _Fun_ chapter is taken from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)'s blog.
 4. Example in _Floating Point_ section in _Common Pitfalls_ chapter is taken from Rachel Thomas' Computational Linear Algebra.
+5. Quicksort snippet has been taken from **Python Cookbook, 2nd Ed**.
 
 ___
