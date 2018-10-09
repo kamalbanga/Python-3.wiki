@@ -11,9 +11,6 @@ Work in Progress 🚧 🏗
 4. [Snippets for Fun and Profit](4.-Snippets-for-Fun-and-Profit): Coding is best learnt by tinkering with common recipes.
 ___
 
-### Notation:
- 1. `>>>` means code is being run on python or ipython repl in terminal
-
 ## Why learn Python?
  * 📈 Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) and is the fastest-growing major programming language. 
  * It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). 
@@ -26,6 +23,12 @@ ___
  * Most code snippets are short and to the point so the particular concept can be grasped in a couple minutes.
  * Ideas in this book are distilled from many great books and blogposts.
  * Prose is succint and emojis filled.
+___
+
+### Notation:
+ 1. `>>>` means code is being run on python repl (in terminal)
+ 2. <sub>python-3.6</sub> means that part of code requires python version _3.6_ or higher.
+___
 
 ## Links to Great Blogposts
  * [Solving Sudoku](http://norvig.com/sudoku.html) by Peter Norvig
