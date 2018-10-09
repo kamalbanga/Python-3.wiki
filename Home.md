@@ -21,6 +21,12 @@ ___
  * 💡 It is dynamically typed and hence the learning curve is easy. It has first-class functions which means you can start learning and using it right away instead of the OOP bloat.
 ___
 
+## Why this book?
+ * This book is code-heavy since I myself learnt Python mostly through trying self-contained examples rather than theory. 
+ * Most code snippets are short and to the point so the particular concept can be grasped in a couple minutes.
+ * Ideas in this book are distilled from many great books and blogposts.
+ * Prose is succint and emojis filled.
+
 ## Links to Great Blogposts
  * [Solving Sudoku](http://norvig.com/sudoku.html) by Peter Norvig
  * [Spell Correction](http://norvig.com/spell-correct.html) by Peter Norvig
