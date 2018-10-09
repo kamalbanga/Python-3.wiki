@@ -8,7 +8,7 @@ Work in Progress 🚧 🏗
 1. [Reference](1.-Reference) 📃: Contains common usage with examples
 2. [Idioms](2.-Idioms) 💯: Better/Pythonic ways of doing common tasks
 3. [Common Pitfalls](3.-Common-Pitfalls) ⁉️: Most prominent mistakes and Python quirks
-4. [Snippets for Fun and Profit](4.-Snippets-for-Fun-and-Profit): Coding is best learnt by tinkering with common recipes.
+4. [Snippets and Recipes](4.-Snippets-and-Recipes): Coding is best learnt by tinkering with common recipes.
 ___
 
 ## Why learn Python?
