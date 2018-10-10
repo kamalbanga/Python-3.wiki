@@ -15,7 +15,7 @@ ___
  * 📈 Python has had [incredible growth](https://stackoverflow.blog/2017/09/06/incredible-growth-python/) and is the fastest-growing major programming language. It's used heavily at Instagram, Dropbox among others.
  * It can do everything data from handling voluminous data (Apache Spark), exploring datasets (Numpy and Pandas), to machine learning (Scikit-learn and PyTorch). 
  * 🌏 It harbours one of the [most used web frameworks](https://insights.stackoverflow.com/survey/2018/#technology-frameworks-libraries-and-tools) (Django).
- * 💡 It is dynamically typed and hence the learning curve is easy. It has first-class functions which means you can start learning and using it right away instead of the OOP bloat.
+ * 💡 It is dynamically typed and hence the learning curve is easy. It has first-class functions which means you can start learning and using it right away instead of the OOP bloat. It has "batteries included", meaning many useful constructs are included in the standard library.
 ___
 
 ## Why this book?
