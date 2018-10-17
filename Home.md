@@ -44,4 +44,5 @@ ___
 4. Example in _Floating Point_ section in _Common Pitfalls_ chapter is taken from Rachel Thomas' Computational Linear Algebra.
 5. Quicksort snippet has been taken from **Python Cookbook, 2nd Ed**.
 
+**_Feedback_**: Please send all feedback to bangaDOTkamalATgmail.com
 ___
