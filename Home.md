@@ -43,6 +43,6 @@ ___
 3. DFS in _Fun_ chapter is taken from [Edd Mann](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/)'s blog.
 4. Example in _Floating Point_ section in _Common Pitfalls_ chapter is taken from Rachel Thomas' Computational Linear Algebra.
 5. Quicksort snippet has been taken from **Python Cookbook, 2nd Ed**.
+___
 
 **_Feedback_**: Please send all feedback to bangaDOTkamalATgmail.com
-___
