@@ -36,6 +36,11 @@ ___
  * [DFS and BFS](https://eddmann.com/posts/depth-first-search-and-breadth-first-search-in-python/) in Python
 ___
 
+## Links to Great Talks
+ * [Expert at Python](https://www.youtube.com/watch?v=7lmCu8wz8ro)
+ * [Python OOP Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc)
+___
+
 ## Credits
 1. _Closures_ in _Common Pitfalls_ chapter is taken from the book **Fluent Python**.
 2. Few snippets in _Strings_ section, flattening nested iterable is from the book **Python Cookbook, 3rd Ed**.
